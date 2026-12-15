@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поиск фильмов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-in">
+      <div>
+        <h1>Фильмы</h1>
+        <p>Найдите фильм за пару секунд</p>
+      </div>
+      <button id="theme" type="button" aria-label="Сменить тему">◐</button>
+    </div>
+  </header>
+
+  <main class="app">
+    <form id="form" class="search">
+      <input id="query" type="search" placeholder="Название фильма" autocomplete="off" required>
+      <button type="submit">Найти</button>
+    </form>
+
+    <div class="chips" id="chips">
+      <button type="button">Batman</button>
+      <button type="button">Avatar</button>
+      <button type="button">Matrix</button>
+      <button type="button">Titanic</button>
+    </div>
+
+    <div class="tabs">
+      <button id="tabSearch" class="on" type="button">Результаты</button>
+      <button id="tabFav" type="button">Избранное <i id="favCount">0</i></button>
+    </div>
+
+    <p id="status"></p>
+    <section id="grid" class="grid"></section>
+  </main>
+
+  <dialog id="modal"></dialog>
+  <footer>This product uses the TMDB API</footer>
+  <script src="script.js"></script>
+</body>
+</html>
