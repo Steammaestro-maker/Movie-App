@@ -1,5 +1,5 @@
 // 1. Настройки. Вставьте свой ключ TMDB вместо текста в кавычках
-const API_KEY = "ВСТАВЬТЕ_КЛЮЧ";
+const API_KEY = "2be416e1de35c32c42f9a174979da86a";
 const API_URL = "https://api.themoviedb.org/3";
 const IMG_URL = "https://image.tmdb.org/t/p/w500";
 const $ = (id) => document.getElementById(id);
