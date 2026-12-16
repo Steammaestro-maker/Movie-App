@@ -3,6 +3,12 @@
 Минималистичный сайт: введите название фильма и получите постер, рейтинг, год и описание.
 Адаптивный, со светлой и тёмной темой. Данные берутся из TMDB API.
 
+## Presentation
+https://docs.google.com/presentation/d/1CbM56TvAn_5K810Nrr3GhsirBHBGgCrSH_ux3pkJ0z4/edit?usp=sharing
+
+## Figma
+https://www.figma.com/design/RWCyPTSLSDs6ju7J5EMM9N
+
 ## Функции
 - Поиск фильмов по названию
 - Популярные фильмы при открытии сайта
